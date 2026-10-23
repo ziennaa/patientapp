@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "823840663806",
+    "project_id": "patient-speech-research",
+    "storage_bucket": "patient-speech-research.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:823840663806:android:19f285e4437c60571f9daf",
+        "android_client_info": {
+          "package_name": "com.example.patient_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBt7vPQR9MRiZUih2TDlFNLKd5wprxy9JQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
