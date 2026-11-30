@@ -42,6 +42,7 @@ dependencies:
   firebase_storage: ^13.6.0
   http: ^1.6.0
   flutter_tts: ^4.2.5
+  stt_record: ^0.0.8
 
 dev_dependencies:
   flutter_test:
